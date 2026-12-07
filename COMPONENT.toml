@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-codex-cli"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools codex cli component"
 upstream = []
