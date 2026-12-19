@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-codex-cli-maintenance
-description: Maintain SigmaOS-tools-codex-cli (system): tools codex cli component
+description: "Maintain SigmaOS-tools-codex-cli (system): tools codex cli component"
 ---
 
 # SigmaOS-tools-codex-cli Maintenance & Parity Skill
