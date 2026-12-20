@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-tools-codex-cli
 
 ## Build & Test
 
