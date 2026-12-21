@@ -3,7 +3,7 @@ name = "SigmaOS-tools-codex-cli"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools codex cli component"
+description = "Codex CLI command generation request/response model for SigmaOS terminal"
 upstream = []
 
 [contract]

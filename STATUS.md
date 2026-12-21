@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools codex cli component
+- **Description:** Codex CLI command generation request/response model for SigmaOS terminal
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-codex-cli` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
