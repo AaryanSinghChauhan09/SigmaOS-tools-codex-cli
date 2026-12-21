@@ -7,7 +7,7 @@ description = "Codex CLI command generation request/response model for SigmaOS t
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-codex-cli", "sigmaos-tools-codex-cli"]
 depends_on = []
 
 [maturity]
