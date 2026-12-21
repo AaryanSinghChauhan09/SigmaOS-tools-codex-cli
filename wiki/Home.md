@@ -4,7 +4,7 @@ tools codex cli component
 
 ## Overview
 
-`SigmaOS-tools-codex-cli` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-codex-cli` — Codex CLI command generation request/response model for SigmaOS terminal. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
