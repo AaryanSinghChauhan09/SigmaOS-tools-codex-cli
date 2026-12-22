@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** `tools-codex-cli`, `sigmaos-tools-codex-cli`
+- **Provides:** tools-codex-cli, sigmaos-tools-codex-cli
 - **Depends on:** —
 
 ## What's next
