@@ -4,7 +4,7 @@ tools codex cli component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-codex-cli`, `sigmaos-tools-codex-cli`
 - **Maturity:** Implemented
 - **Language:** rust
 
