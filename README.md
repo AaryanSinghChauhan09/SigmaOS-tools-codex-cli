@@ -1,6 +1,6 @@
 # SigmaOS-tools-codex-cli
 
-- **Description:** tools codex cli component
+- **Description:** Codex CLI command generation request/response model for SigmaOS terminal
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~161 non-empty LOC
 - **Tests:** `tests/` present
